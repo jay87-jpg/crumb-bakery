@@ -1,183 +1,306 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex">
-<title>Crumb and Crust, today's bakery board (sample)</title>
-<meta name="description" content="Sample bakery menu board. Add bread, buns and cakes to your order and send it on WhatsApp for pickup.">
+<title>Crumb &amp; Crust | Neighbourhood bakery in Secunderabad</title>
+<meta name="description" content="Bread, pastries and cakes baked every morning in Marredpally, Secunderabad. Fill your bag, send it on WhatsApp and pick it up warm. Call +91 86886 70527.">
 <link rel="canonical" href="https://jay87-jpg.github.io/crumb-bakery/">
-<meta property="og:title" content="Crumb and Crust, today's bakery board (sample)">
-<meta property="og:description" content="Pick from the board, send the list, collect it warm. Sample site.">
-<meta name="theme-color" content="#2F3A33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Crumb &amp; Crust | Neighbourhood bakery">
+<meta property="og:description" content="Fill your bag, send it on WhatsApp, pick it up warm.">
+<meta property="og:image" content="https://jay87-jpg.github.io/crumb-bakery/img/hero.webp">
+<meta name="theme-color" content="#3A2317">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Crumb and Crust (sample)","description":"Sample site for a bakery. Replace with real details before launch."}</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Crumb & Crust","description":"Neighbourhood bakery. Bread, pastries and cakes, with cakes made to order.","telephone":"+91-8688670527","url":"https://jay87-jpg.github.io/crumb-bakery/","image":"https://jay87-jpg.github.io/crumb-bakery/img/hero.webp","founder":{"@type":"Person","name":"Sneha Rao"},"servesCuisine":"Bakery","address":{"@type":"PostalAddress","addressLocality":"Marredpally, Secunderabad","addressRegion":"Telangana","addressCountry":"IN"}}</script>
 <style>
-:root{--board:#2F3A33;--board2:#26302A;--chalk:#F4F1E8;--pink:#F6A6B8;--sun:#F7D774;--sky:#A7D3E8;--wood:#8A5A36;--wood2:#6E4527}
+:root{--flour:#FBFAF8;--crust:#3A2317;--oven:#22140C;--rasp:#B8285A;--kraft:#DCC29A;--kraft2:#C9AB7C;--mute:#6B5546;--line:#E9E2D9}
 *{box-sizing:border-box}
-body{margin:0;background:var(--wood);color:var(--chalk);font:400 23px/1.4 "Patrick Hand",system-ui,sans-serif;padding:14px 14px 120px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--flour);color:var(--crust);font:400 19px/1.6 "Bricolage Grotesque",system-ui,sans-serif;font-optical-sizing:auto}
+img{display:block;max-width:100%}
+a{color:inherit}
 button,input,textarea{font:inherit;color:inherit}
-:focus-visible{outline:3px dashed var(--sun);outline-offset:4px}
-.skip{position:absolute;left:12px;top:-80px;background:var(--sun);color:var(--board);padding:10px 16px;z-index:9;border-radius:8px}
+:focus-visible{outline:3px solid var(--rasp);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-80px;background:var(--crust);color:#fff;padding:10px 16px;z-index:40;border-radius:10px}
 .skip:focus{top:12px}
-.frame{max-width:1180px;margin:0 auto;border-radius:16px;padding:14px;background:linear-gradient(135deg,var(--wood2),var(--wood) 40%,var(--wood2));box-shadow:inset 0 0 0 3px rgba(0,0,0,.15)}
-.board{border-radius:8px;padding:clamp(22px,4vw,56px);background:radial-gradient(ellipse at 20% 15%,rgba(255,255,255,.07),transparent 40%),radial-gradient(ellipse at 80% 70%,rgba(255,255,255,.05),transparent 45%),var(--board);position:relative;overflow:hidden}
-.board::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.018) 0 3px,transparent 3px 9px);pointer-events:none}
-.sample{font-family:Nunito,sans-serif;font-size:15px;font-weight:600;color:var(--board);background:var(--sun);display:inline-block;padding:4px 12px;border-radius:4px;transform:rotate(-1deg)}
-header.head{text-align:center;position:relative}
-h1{margin:16px 0 0;font-size:clamp(58px,11vw,130px);line-height:.95;font-weight:400;letter-spacing:.01em;text-shadow:0 0 1px rgba(244,241,232,.6)}
-h1 .amp{color:var(--pink)}
-.tag{font-size:clamp(24px,3vw,30px);margin:10px auto 0;max-width:30ch}
-.swash{width:min(360px,70%);margin:18px auto 0;display:block}
-.howto{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;margin:20px 0 0;padding:0;list-style:none;font-size:22px;color:var(--sky)}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:44px;position:relative}
-.cols section+section{border-left:2px dashed rgba(244,241,232,.25);padding-left:clamp(24px,3vw,44px)}
-h2{font-weight:400;font-size:44px;margin:0 0 6px;line-height:1}
-h2.c1{color:var(--sun)} h2.c2{color:var(--pink)} h2.c3{color:var(--sky)}
-.note{font-size:20px;opacity:.8;margin:0 0 16px}
-.menu{list-style:none;margin:0;padding:0}
-.gallery{margin-top:56px;position:relative}
-.gallery[hidden]{display:none}
-.gallery h2{font-size:clamp(38px,5vw,56px);font-weight:400;margin:0;line-height:1;color:var(--pink)}
-.gnote{font-size:21px;margin:8px 0 26px;opacity:.9;max-width:40ch}
-.pins{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,40vw),1fr));gap:30px 18px}
-.pin{background:#FBF8F0;color:var(--board);padding:12px 12px 14px;box-shadow:0 10px 22px rgba(0,0,0,.35);position:relative;transform:rotate(var(--r,-1.5deg))}
-.pin:nth-child(2n){--r:1.4deg}.pin:nth-child(3n){--r:-.6deg}
-.pin::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(247,215,116,.75);transform:rotate(-3deg)}
-.pin img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#E8E2D2}
-.pin h3{font-weight:400;font-size:clamp(22px,2vw,27px);margin:10px 0 0;line-height:1.05}
-.pin p{margin:2px 0 10px;font-size:19px;color:#4B5650}
-.pin button{min-height:48px;width:100%;border:2px solid var(--board);background:transparent;color:var(--board);font:800 17px Nunito,sans-serif;border-radius:6px;cursor:pointer}
-.pin button[aria-pressed=true]{background:var(--board);color:var(--chalk)}
-.item{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:14px 0;border-bottom:2px dotted rgba(244,241,232,.25)}
-.item svg{width:52px;height:44px;margin-top:4px}
-.item h3{font-weight:400;font-size:28px;margin:0;line-height:1.05}
-.item p{margin:2px 0 8px;font-size:20px;opacity:.85}
-.qty{display:inline-flex;align-items:center;gap:4px;border:2px solid rgba(244,241,232,.6);border-radius:30px;padding:2px}
-.qty button{width:44px;height:44px;border-radius:50%;border:0;background:transparent;font:800 24px/1 Nunito,sans-serif;cursor:pointer;color:var(--chalk)}
-.qty button:hover{background:rgba(244,241,232,.12)}
-.qty button:disabled{opacity:.3;cursor:default}
-.qty output{min-width:30px;text-align:center;font-size:24px}
-.item.has .qty{border-color:var(--sun);background:rgba(247,215,116,.12)}
-.ask{font-size:20px;color:var(--sun)}
-.pickup{margin-top:46px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:2px dashed rgba(244,241,232,.25);padding-top:30px}
-.pickup b{display:block;font-size:28px;color:var(--pink);font-weight:400}
-.pickup a{color:var(--chalk);font-size:28px;min-height:44px;display:inline-flex;align-items:center}
-details.q{margin-top:32px;border-top:2px dashed rgba(244,241,232,.25)}
-details.q summary{min-height:56px;display:flex;align-items:center;font-size:26px;cursor:pointer;color:var(--sky)}
-details.q p{margin:0 0 14px;font-size:21px}
-.dust{position:fixed;pointer-events:none;width:6px;height:6px;border-radius:50%;background:var(--chalk);z-index:30}
-/* basket */
-.basket{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(560px,calc(100% - 24px));z-index:20;font-family:Nunito,sans-serif;color:var(--board)}
-.bbar{width:100%;min-height:64px;border-radius:18px;border:0;background:var(--chalk);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 18px;font-weight:800;font-size:19px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.bbar .count{background:var(--board);color:var(--sun);border-radius:99px;min-width:36px;height:36px;display:grid;place-items:center;padding:0 10px}
-.bbar.bump{animation:bump .35s ease}
-@keyframes bump{40%{transform:scale(1.04)}}
-.sheet{background:var(--chalk);border-radius:20px;padding:20px;margin-bottom:10px;box-shadow:0 10px 30px rgba(0,0,0,.35);max-height:70vh;overflow:auto}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1}
+h2{font-size:clamp(38px,5.6vw,72px);margin:0 0 16px;max-width:15ch}
+.lede{font-size:clamp(19px,2vw,22px);color:var(--mute);max-width:46ch;margin:0}
+section{padding:clamp(72px,10vw,130px) 0}
+.arch{border-radius:999px 999px 22px 22px;overflow:hidden;background:var(--line)}
+.arch img{width:100%;height:100%;object-fit:cover}
+
+/* nav */
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px clamp(20px,3vw,40px)}
+.logo{font-weight:800;font-size:26px;letter-spacing:-.04em;text-decoration:none}
+.logo span{color:var(--rasp)}
+.top nav{display:flex;gap:6px;align-items:center}
+.top nav a{text-decoration:none;font-weight:600;font-size:17px;padding:10px 12px;border-radius:10px}
+.top nav a:hover{background:var(--line)}
+.top nav a.call{background:var(--crust);color:#fff;border-radius:99px;padding:10px 18px}
+@media (max-width:760px){.top nav a:not(.call){display:none}}
+
+/* hero */
+.hero{padding:clamp(16px,3vw,40px) 0 clamp(60px,8vw,110px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:end}
+.hero h1{font-size:clamp(54px,9.4vw,138px);margin:0 0 24px;letter-spacing:-.045em;max-width:9ch}
+.hero p{font-size:clamp(19px,2vw,23px);max-width:34ch;margin:0 0 30px;color:var(--mute)}
+.hero .arch{aspect-ratio:4/5.2}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{min-height:60px;padding:0 26px;border-radius:99px;border:0;font-weight:700;font-size:19px;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.r{background:var(--rasp);color:#fff}
+.btn.c{background:var(--crust);color:#fff}
+.btn.o{border:2px solid var(--crust);background:transparent}
+.strip{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:17px;color:var(--mute)}
+.strip b{color:var(--crust);display:block;font-size:19px}
+@media (max-width:820px){.hgrid{grid-template-columns:1fr}.hero .arch{aspect-ratio:1/1.05;max-width:520px;width:88%;justify-self:center}}
+
+/* menu */
+.menu{background:#fff;border-block:1px solid var(--line)}
+.mhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;background:var(--flour);border:1px solid var(--line);padding:5px;border-radius:99px;position:sticky;top:10px;z-index:5;width:max-content;max-width:100%;margin:36px 0 26px}
+.tabs a{min-height:48px;display:inline-flex;align-items:center;padding:0 20px;border-radius:99px;text-decoration:none;font-weight:700;font-size:17px}
+.tabs a[aria-current=true]{background:var(--crust);color:#fff}
+.shelf{scroll-margin-top:90px;margin-top:18px}
+.shelf h3{font-size:clamp(30px,3.4vw,42px);margin:40px 0 4px}
+.shelf>p{margin:0 0 22px;color:var(--mute)}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:34px 22px}
+.item{display:flex;flex-direction:column}
+.item .arch{aspect-ratio:4/4.6}
+.item h4{font-weight:800;font-size:24px;letter-spacing:-.02em;margin:16px 0 2px;line-height:1.1}
+.item p{margin:0 0 14px;color:var(--mute);font-size:17px;line-height:1.45}
+.qty{margin-top:auto;display:flex;align-items:center;justify-content:space-between;border:2px solid var(--line);border-radius:99px;padding:3px;transition:border-color .2s,background-color .2s}
+.qty button{width:48px;height:48px;border-radius:50%;border:0;background:var(--flour);font-size:26px;line-height:1;cursor:pointer;font-weight:600}
+.qty button.add{background:var(--crust);color:#fff}
+.qty button:disabled{opacity:.35;cursor:default}
+.qty output{font-weight:700;font-size:18px;text-align:center;flex:1}
+.item.has .qty{border-color:var(--rasp);background:#FBEFF3}
+@media (max-width:560px){.items{grid-template-columns:1fr 1fr;gap:26px 14px}.item h4{font-size:19px}.item p{font-size:15px}.qty button{width:44px;height:44px}.qty output{font-size:16px}}
+
+/* day */
+.day{background:var(--oven);color:#F4EBE2}
+.day .lede{color:#CDBBAA}
+.dgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+.dgrid .arch{aspect-ratio:4/5}
+.phases{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:4px}
+.phases li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:20px 0;border-top:1px solid rgba(255,255,255,.14)}
+.phases b{color:var(--kraft);font-size:19px}
+.phases span{color:#CDBBAA}
+@media (max-width:820px){.dgrid{grid-template-columns:1fr}.dgrid .arch{aspect-ratio:1;max-width:460px}.phases li{grid-template-columns:1fr;gap:2px}}
+
+/* cakes */
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px;align-items:end}
+.cgrid .arch:nth-child(1){aspect-ratio:3/4}
+.cgrid .arch:nth-child(2){aspect-ratio:3/4.8}
+.cgrid .arch:nth-child(3){aspect-ratio:3/4}
+.tell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);margin-top:56px;align-items:start}
+.tell ul{margin:0;padding:0;list-style:none}
+.tell li{padding:14px 0;border-top:1px solid var(--line);font-size:20px}
+.tell li:last-child{border-bottom:1px solid var(--line)}
+@media (max-width:820px){.cgrid{grid-template-columns:1fr 1fr}.cgrid .arch:nth-child(3){display:none}.tell{grid-template-columns:1fr}}
+
+/* cakes.json gallery + owner photo wall */
+.gallery[hidden],.wall[hidden]{display:none}
+.pins{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,44vw),1fr));gap:30px 18px}
+.pin .arch{aspect-ratio:4/4.6}
+.pin h3{font-size:22px;margin:14px 0 2px}
+.pin p{margin:0 0 12px;color:var(--mute);font-size:17px}
+.pin button{min-height:50px;width:100%;border-radius:99px;border:2px solid var(--crust);background:transparent;font-weight:700;cursor:pointer}
+.pin button[aria-pressed=true]{background:var(--crust);color:#fff}
+.wall ul{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:20px}
+.wall img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;background:var(--line)}
+.wall p{margin:8px 2px 0;color:var(--mute);font-size:17px}
+
+/* visit + owner */
+.visit{background:var(--kraft)}
+.vgrid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:center}
+.visit .lede{color:#5A4333}
+.facts{display:grid;gap:0;margin:30px 0 30px}
+.facts div{padding:16px 0;border-top:1px solid rgba(58,35,23,.2)}
+.facts dt{font-weight:800;font-size:20px}
+.facts dd{margin:2px 0 0;color:#5A4333}
+.visit .arch{aspect-ratio:4/4.4}
+.note{margin-top:48px;display:flex;gap:18px;align-items:center}
+.mono{width:64px;height:64px;border-radius:50%;background:var(--crust);color:var(--kraft);display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
+.note p{margin:0;font-size:20px;max-width:46ch}
+.note b{display:block}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr}.visit .arch{max-width:460px}}
+
+/* faq */
+.faq .wrap{max-width:860px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700;font-size:21px;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:30px;font-weight:400;color:var(--rasp);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 22px;color:var(--mute);max-width:62ch}
+
+.end{background:var(--rasp);color:#fff;text-align:left}
+.end h2{max-width:13ch}
+.end a.big{display:inline-block;font-weight:800;font-size:clamp(36px,6.4vw,84px);letter-spacing:-.04em;text-decoration:none;margin:4px 0 28px;line-height:1}
+.end .btn.w{background:#fff;color:var(--rasp)}
+.end .btn.o{border-color:#fff;color:#fff}
+footer{background:var(--oven);color:#CDBBAA;padding:32px 0 130px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#fff}
+
+/* paper bag */
+.bag{position:fixed;right:clamp(12px,3vw,32px);bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;width:min(420px,calc(100% - 24px))}
+.bbar{margin-left:auto;display:flex;align-items:center;gap:14px;min-height:66px;padding:0 22px 0 14px;border-radius:20px 20px 20px 20px;border:0;background:var(--kraft);color:var(--crust);font-weight:800;font-size:19px;cursor:pointer;box-shadow:0 18px 40px -16px rgba(34,20,12,.55),inset 0 -6px 0 var(--kraft2)}
+.bbar svg{width:38px;height:42px;flex:none}
+.bbar .count{background:var(--crust);color:#fff;border-radius:99px;min-width:34px;height:34px;display:grid;place-items:center;padding:0 10px;font-size:17px}
+.bbar.bump{animation:bump .4s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bump{40%{transform:scale(1.06) rotate(-2deg)}}
+.sheet{background:#fff;border-radius:22px;padding:22px;margin-bottom:10px;box-shadow:0 24px 60px -20px rgba(34,20,12,.5);max-height:72vh;overflow:auto;border:1px solid var(--line)}
 .sheet[hidden]{display:none}
-.sheet h2{font-family:Nunito,sans-serif;font-weight:800;font-size:24px;color:var(--board);margin:0 0 10px}
+.sheet h2{font-size:28px;margin:0 0 10px}
 .sheet ul{list-style:none;margin:0 0 14px;padding:0}
-.sheet li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #DDD7C8;font-size:18px}
-.sheet .empty{font-size:18px;margin:0 0 12px}
-.sheet label{display:block;font-weight:800;font-size:16px;margin:10px 0 4px}
-.sheet input,.sheet textarea{width:100%;min-height:52px;border-radius:12px;border:2px solid #C9C2AF;padding:10px 12px;font:600 18px Nunito,sans-serif;color:var(--board);background:#fff}
-.send{margin-top:14px;width:100%;min-height:58px;border-radius:14px;border:0;background:var(--board);color:var(--sun);font:800 19px Nunito,sans-serif;cursor:pointer}
+.sheet li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:18px}
+.sheet .empty{margin:0 0 12px;color:var(--mute)}
+.sheet label{display:block;font-weight:700;font-size:16px;margin:12px 0 4px}
+.sheet input,.sheet textarea{width:100%;min-height:54px;border-radius:14px;border:2px solid #D9CFC3;padding:10px 14px;font-size:18px;background:#fff}
+.sheet .btn{width:100%;margin-top:16px}
 .msg{font-size:16px;font-weight:600;margin:10px 0 0}
 .msg:empty{display:none}
-.fine{font-size:15px;margin:8px 0 0;color:#5A554A}
-@media (max-width:900px){.cols{grid-template-columns:1fr}.cols section+section{border-left:0;padding-left:0;border-top:2px dashed rgba(244,241,232,.25);padding-top:26px}.pickup{grid-template-columns:1fr}}
-@media (max-width:480px){body{padding:8px 8px 110px}.frame{padding:8px}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.item.pic{grid-template-columns:72px 1fr}
-.item .thumb{width:72px;height:72px;object-fit:cover;border-radius:50%;border:3px solid var(--chalk);margin-top:2px}
-.wall{margin-top:50px}
-.wall[hidden]{display:none}
-.wall h2{font-size:clamp(34px,4.5vw,48px);font-weight:400;margin:0 0 18px;color:var(--sun);line-height:1}
-.wall ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,80vw),1fr));gap:22px}
-.wall li{background:var(--wood);padding:10px;border-radius:4px;box-shadow:inset 0 0 0 3px var(--wood2),0 8px 18px rgba(0,0,0,.35)}
-.wall img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--board2)}
-.wall p{margin:8px 2px 0;color:var(--chalk);font-size:20px;line-height:1.2}
+.fine{font-size:15px;margin:10px 0 0;color:var(--mute)}
+.fly{position:fixed;z-index:50;border-radius:50%;object-fit:cover;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <a class="skip" href="#menu">Skip to the menu</a>
-<div class="frame">
-<main class="board" id="main">
-  <header class="head">
-    <span class="sample">Sample site, made-up bakery</span>
-    <h1>Crumb <span class="amp">&amp;</span> Crust</h1>
-    <p class="tag">Today's board. Tap plus to add, send your list, pick it up warm.</p>
-    <svg class="swash" viewBox="0 0 360 30" aria-hidden="true"><path d="M6 18 C 80 2 140 30 200 14 S 320 6 354 16" fill="none" stroke="#F6A6B8" stroke-width="4" stroke-linecap="round"/></svg>
-  </header>
+<header class="top">
+  <a class="logo" href="#">Crumb <span>&amp;</span> Crust</a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#cakes">Cakes to order</a><a href="#visit">Visit</a><a class="call" href="tel:+918688670527">Call</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hgrid">
+      <div>
+        <h1>Bread out of the oven this morning</h1>
+        <p>A neighbourhood bakery in Marredpally. Fill your bag below, send it on WhatsApp, and pick it up warm.</p>
+        <div class="btns"><a class="btn r" href="#menu">Fill your bag</a><a class="btn o" href="#cakes">Order a cake</a></div>
+        <div class="strip"><div><b>Pickup at the counter</b>Tell us the time when you order</div><div><b>Cakes to order</b>One day's notice</div></div>
+      </div>
+      <div class="arch"><img src="img/hero.webp" srcset="img/hero-s.webp 560w, img/hero.webp 1024w" sizes="(max-width:820px) 88vw, 40vw" alt="Wooden bakery shelves stacked with fresh loaves and rolls" fetchpriority="high"></div>
+    </div>
+  </section>
 
-  <div class="cols" id="menu">
-    <section aria-labelledby="c1">
-      <h2 id="c1" class="c1">Bread</h2>
-      <p class="note">Baked in the morning. Sliced on request.</p>
-      <ul class="menu">
-        <li class="item" data-name="White sandwich loaf"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><path d="M6 38 V18 q0 -12 20 -12 q20 0 20 12 v20z"/><path d="M16 16 q4 6 0 12 M26 14 q4 6 0 12 M36 16 q4 6 0 12"/></svg><div><h3>White sandwich loaf</h3><p>Soft, good for toast.</p><div class="qty" role="group" aria-label="White sandwich loaf, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-        <li class="item" data-name="Brown wheat loaf"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><ellipse cx="26" cy="26" rx="21" ry="14"/><path d="M14 22 h24 M16 30 h20"/></svg><div><h3>Brown wheat loaf</h3><p>Whole wheat, firmer crumb.</p><div class="qty" role="group" aria-label="Brown wheat loaf, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-        <li class="item" data-name="Pav buns, pack"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><circle cx="16" cy="20" r="10"/><circle cx="36" cy="20" r="10"/><circle cx="26" cy="32" r="10"/></svg><div><h3>Pav buns, pack</h3><p>Soft dinner buns.</p><div class="qty" role="group" aria-label="Pav buns, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-      </ul>
-    </section>
-    <section aria-labelledby="c2">
-      <h2 id="c2" class="c2">Buns and biscuits</h2>
-      <p class="note">Sweet things for the tea break.</p>
-      <ul class="menu">
-        <li class="item" data-name="Cream bun"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><circle cx="26" cy="22" r="16"/><path d="M12 22 h28" stroke="#F6A6B8" stroke-width="5"/></svg><div><h3>Cream bun</h3><p>Split and filled with sweet cream.</p><div class="qty" role="group" aria-label="Cream bun, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-        <li class="item" data-name="Coconut bun"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><path d="M8 32 q18 -30 36 0z"/><path d="M16 26 l2 -2 M24 22 l2 -2 M32 26 l2 -2" stroke-linecap="round"/></svg><div><h3>Coconut bun</h3><p>Sweet coconut filling.</p><div class="qty" role="group" aria-label="Coconut bun, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-        <li class="item" data-name="Butter biscuits, box"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><circle cx="18" cy="24" r="11"/><circle cx="34" cy="20" r="11"/></svg><div><h3>Butter biscuits, box</h3><p>Crisp round biscuits.</p><div class="qty" role="group" aria-label="Butter biscuits, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-      </ul>
-    </section>
-    <section aria-labelledby="c3">
-      <h2 id="c3" class="c3">Cakes</h2>
-      <p class="note">Whole cakes need a day's notice. Placeholder: confirm.</p>
-      <ul class="menu">
-        <li class="item" data-name="Plum cake"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><rect x="6" y="14" width="40" height="22" rx="3"/><circle cx="16" cy="25" r="2" fill="#F6A6B8"/><circle cx="28" cy="29" r="2" fill="#F6A6B8"/><circle cx="38" cy="23" r="2" fill="#F6A6B8"/></svg><div><h3>Plum cake</h3><p>Dense fruit cake, whole.</p><div class="qty" role="group" aria-label="Plum cake, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-        <li class="item" data-name="Sponge cake slice"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><path d="M6 34 L44 34 L44 18 Z"/><path d="M14 30 L44 26" stroke="#F7D774"/></svg><div><h3>Sponge cake slice</h3><p>Light vanilla sponge.</p><div class="qty" role="group" aria-label="Sponge cake slice, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-        <li class="item" data-name="Birthday cake (to order)"><svg viewBox="0 0 52 44" fill="none" stroke="#F4F1E8" stroke-width="2.5" aria-hidden="true"><rect x="8" y="20" width="36" height="18" rx="4"/><path d="M8 26 q6 5 12 0 t12 0 t12 0" stroke="#F6A6B8"/><path d="M26 20 v-8"/><path d="M26 4 q4 4 0 7 q-4 -3 0 -7" fill="#F7D774" stroke="none"/></svg><div><h3>Birthday cake</h3><p>Tell us size, flavour and the name to write in your note.</p><div class="qty" role="group" aria-label="Birthday cake, quantity"><button type="button" data-d="-1" aria-label="Remove one">−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div></li>
-      </ul>
-    </section>
-  </div>
+  <section class="menu" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="mhead"><div><h2 id="menu-h">Today's shelves</h2><p class="lede">Tap plus to put it in your bag. We reply with the total and when it will be ready.</p></div></div>
+      <nav class="tabs" aria-label="Menu sections"><a href="#bread" aria-current="true">Bread</a><a href="#pastry">Pastries</a><a href="#cake">Cakes</a></nav>
+      <div class="shelf" id="bread"><h3>Bread</h3><p>Baked first thing. Sliced on request.</p><ul class="items"><li class="item" data-name="Sourdough round"><div class="arch"><img src="img/sourdough-s.webp" alt="Round sourdough loaf on a wooden board" loading="lazy" width="560" height="640"></div><h4>Sourdough round</h4><p>Crisp crust, chewy open crumb.</p><div class="qty" role="group" aria-label="Sourdough round, quantity"><button type="button" data-d="-1" aria-label="Remove one Sourdough round">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Sourdough round">+</button></div></li><li class="item" data-name="Seeded baguette"><div class="arch"><img src="img/baguette-s.webp" alt="Three seeded baguettes on sackcloth" loading="lazy" width="560" height="640"></div><h4>Seeded baguette</h4><p>Long loaf rolled in seeds.</p><div class="qty" role="group" aria-label="Seeded baguette, quantity"><button type="button" data-d="-1" aria-label="Remove one Seeded baguette">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Seeded baguette">+</button></div></li><li class="item" data-name="Country loaf"><div class="arch"><img src="img/fruitloaf-s.webp" alt="A large crusty loaf in a bakery" loading="lazy" width="560" height="640"></div><h4>Country loaf</h4><p>A big everyday loaf to share.</p><div class="qty" role="group" aria-label="Country loaf, quantity"><button type="button" data-d="-1" aria-label="Remove one Country loaf">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Country loaf">+</button></div></li><li class="item" data-name="Sesame buns, pack"><div class="arch"><img src="img/buns-s.webp" alt="A basket of glazed buns topped with sesame" loading="lazy" width="560" height="640"></div><h4>Sesame buns, pack</h4><p>Soft glazed buns.</p><div class="qty" role="group" aria-label="Sesame buns, pack, quantity"><button type="button" data-d="-1" aria-label="Remove one Sesame buns, pack">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Sesame buns, pack">+</button></div></li></ul></div>
+<div class="shelf" id="pastry"><h3>Pastries</h3><p>Flaky and buttery, best the same day.</p><ul class="items"><li class="item" data-name="Butter croissant"><div class="arch"><img src="img/croissant-s.webp" alt="A pile of golden croissants" loading="lazy" width="560" height="640"></div><h4>Butter croissant</h4><p>Layered, golden, flaky.</p><div class="qty" role="group" aria-label="Butter croissant, quantity"><button type="button" data-d="-1" aria-label="Remove one Butter croissant">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Butter croissant">+</button></div></li><li class="item" data-name="Cinnamon swirl"><div class="arch"><img src="img/swirl-s.webp" alt="Cinnamon pastries in a row" loading="lazy" width="560" height="640"></div><h4>Cinnamon swirl</h4><p>Rolled with cinnamon sugar.</p><div class="qty" role="group" aria-label="Cinnamon swirl, quantity"><button type="button" data-d="-1" aria-label="Remove one Cinnamon swirl">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Cinnamon swirl">+</button></div></li><li class="item" data-name="Blueberry danish"><div class="arch"><img src="img/danish-s.webp" alt="A blueberry and custard pastry on a plate" loading="lazy" width="560" height="640"></div><h4>Blueberry danish</h4><p>Custard and blueberries.</p><div class="qty" role="group" aria-label="Blueberry danish, quantity"><button type="button" data-d="-1" aria-label="Remove one Blueberry danish">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Blueberry danish">+</button></div></li><li class="item" data-name="Seeded rolls, pack"><div class="arch"><img src="img/rolls-s.webp" alt="Seeded bread rolls in a bakery display" loading="lazy" width="560" height="640"></div><h4>Seeded rolls, pack</h4><p>Crusty rolls with seeds and poppy.</p><div class="qty" role="group" aria-label="Seeded rolls, pack, quantity"><button type="button" data-d="-1" aria-label="Remove one Seeded rolls, pack">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Seeded rolls, pack">+</button></div></li></ul></div>
+<div class="shelf" id="cake"><h3>Cakes</h3><p>Slices from the counter, and whole cakes to order.</p><ul class="items"><li class="item" data-name="Raisin bread"><div class="arch"><img src="img/plum-s.webp" alt="Slices of raisin bread" loading="lazy" width="560" height="640"></div><h4>Raisin bread</h4><p>Sweet loaf studded with raisins.</p><div class="qty" role="group" aria-label="Raisin bread, quantity"><button type="button" data-d="-1" aria-label="Remove one Raisin bread">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Raisin bread">+</button></div></li><li class="item" data-name="Butter cake slice"><div class="arch"><img src="img/sponge-s.webp" alt="A slice of butter cake next to a coffee cup" loading="lazy" width="560" height="640"></div><h4>Butter cake slice</h4><p>Soft and golden.</p><div class="qty" role="group" aria-label="Butter cake slice, quantity"><button type="button" data-d="-1" aria-label="Remove one Butter cake slice">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Butter cake slice">+</button></div></li><li class="item" data-name="Chocolate cake slice"><div class="arch"><img src="img/choc-s.webp" alt="A slice of chocolate cake with chocolate sauce" loading="lazy" width="560" height="640"></div><h4>Chocolate cake slice</h4><p>Rich chocolate layers.</p><div class="qty" role="group" aria-label="Chocolate cake slice, quantity"><button type="button" data-d="-1" aria-label="Remove one Chocolate cake slice">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Chocolate cake slice">+</button></div></li><li class="item" data-name="Birthday cake (to order)"><div class="arch"><img src="img/birthday-s.webp" alt="A vanilla cream cake topped with fruit" loading="lazy" width="560" height="640"></div><h4>Birthday cake (to order)</h4><p>Tell us size, flavour and the name in your note.</p><div class="qty" role="group" aria-label="Birthday cake (to order), quantity"><button type="button" data-d="-1" aria-label="Remove one Birthday cake (to order)">−</button><output aria-live="polite">Add</output><button type="button" class="add" data-d="1" aria-label="Add one Birthday cake (to order)">+</button></div></li></ul></div>
+    </div>
+  </section>
+
+  <section class="day" aria-labelledby="day-h">
+    <div class="wrap dgrid">
+      <div class="arch"><img src="img/dough-s.webp" srcset="img/dough-s.webp 560w, img/dough.webp 1024w" sizes="(max-width:820px) 90vw, 40vw" alt="Hands rolling pastry dough on a floured wooden table" loading="lazy"></div>
+      <div>
+        <h2 id="day-h">How a bake day goes</h2>
+        <p class="lede">Order the evening before and your bag is packed as soon as it comes out.</p>
+        <ol class="phases">
+          <li><b>Before sunrise</b><span>Dough is shaped and the ovens are lit.</span></li>
+          <li><b>Early morning</b><span>Loaves and buns come out first, then pastries.</span></li>
+          <li><b>Through the day</b><span>Cakes are finished and orders are packed for pickup.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="cakes" id="cakes" aria-labelledby="cakes-h">
+    <div class="wrap">
+      <h2 id="cakes-h">Cakes made for your day</h2>
+      <p class="lede">Birthdays, small celebrations, office treats. Tell us a day ahead and we bake it for you.</p>
+      <div class="cgrid">
+        <div class="arch"><img src="img/redvelvet-s.webp" srcset="img/redvelvet-s.webp 560w, img/redvelvet.webp 1024w" sizes="(max-width:820px) 50vw, 33vw" alt="Red velvet cake with a slice cut out" loading="lazy"></div>
+        <div class="arch"><img src="img/birthday-s.webp" srcset="img/birthday-s.webp 560w, img/birthday.webp 1024w" sizes="(max-width:820px) 50vw, 33vw" alt="Vanilla cream cake topped with fresh fruit" loading="lazy"></div>
+        <div class="arch"><img src="img/piping-s.webp" srcset="img/piping-s.webp 560w, img/piping.webp 1024w" sizes="33vw" alt="Hands piping cream onto a cake" loading="lazy"></div>
+      </div>
+      <div class="tell">
+        <div><h3 style="font-size:32px;margin:0 0 12px">What to tell us</h3><p class="lede">Put it in your WhatsApp message and we reply with the price.</p>
+          <div class="btns" style="margin-top:24px"><a class="btn c" href="https://wa.me/918688670527?text=Hello%20Crumb%20%26%20Crust%2C%20I%20would%20like%20to%20order%20a%20cake." target="_blank" rel="noopener">Ask about a cake</a></div></div>
+        <ul><li>The day you need it</li><li>Size, or how many people</li><li>Flavour, and if it should be eggless</li><li>The name or message to write on it</li></ul>
+      </div>
+    </div>
+  </section>
 
   <section class="gallery" id="gallery" aria-labelledby="g-h" hidden>
-    <h2 id="g-h">Cakes we've made</h2>
-    <p class="gnote">Like one of these? Add it to your order and tell us the size and flavour in the note.</p>
-    <ul class="pins" id="pins"></ul>
+    <div class="wrap">
+      <h2 id="g-h">Cakes we've made</h2>
+      <p class="lede">Like one of these? Add it to your bag and tell us the size and flavour in the note.</p>
+      <ul class="pins" id="pins"></ul>
+    </div>
   </section>
 
   <section class="wall" id="wall" aria-labelledby="wall-h" hidden>
-    <h2 id="wall-h">Inside the bakery</h2>
-    <ul id="wall-list"></ul>
+    <div class="wrap"><h2 id="wall-h">Inside the bakery</h2><ul id="wall-list"></ul></div>
   </section>
-  <div class="pickup">
-    <div><b>Where</b>Address: add yours</div>
-    <div><b>When</b>Open: add your hours</div>
-    <div><b>Call the counter</b><a href="tel:+910000000000">+91 00000 00000</a><br><span style="font-size:18px">Sample number</span></div>
-  </div>
-  <details class="q"><summary>Do you deliver?</summary><p>Placeholder answer. Say whether you deliver, and where.</p></details>
-  <details class="q"><summary>Do you make eggless cakes?</summary><p>Placeholder answer. List any eggless items you really make.</p></details>
-</main>
-</div>
 
-<div class="basket" aria-label="Your order">
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap vgrid">
+      <div>
+        <h2 id="visit-h">Come by the counter</h2>
+        <p class="lede">Pickup only for now. Order ahead and your bag is waiting.</p>
+        <dl class="facts">
+          <div><dt>Where</dt><dd>Marredpally, Secunderabad</dd></div>
+          <div><dt>Pickup</dt><dd>Tell us your time when you order</dd></div>
+          <div><dt>Phone and WhatsApp</dt><dd><a href="tel:+918688670527">+91 86886 70527</a></dd></div>
+        </dl>
+        <div class="note"><span class="mono" aria-hidden="true">SR</span><p><b>Sneha Rao, baker and owner</b>Message me if you are not sure what to order. I'm happy to help.</p></div>
+      </div>
+      <div class="arch"><img src="img/counter-s.webp" srcset="img/counter-s.webp 560w, img/counter.webp 1024w" sizes="(max-width:820px) 90vw, 40vw" alt="A bakery counter with pastries and bread on display" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h">Good to know</h2>
+      <details><summary>Do you deliver?</summary><p>Not yet. Orders are for pickup at the counter.</p></details>
+      <details><summary>Can I get an eggless cake?</summary><p>Ask when you order. Tell us it should be eggless and we tell you what we can make.</p></details>
+      <details><summary>How early should I order?</summary><p>Bread and pastries: the evening before is best. Whole cakes: at least one day ahead.</p></details>
+      <details><summary>How do I pay?</summary><p>Pay at the counter when you pick up. Ask on WhatsApp which payment options we take.</p></details>
+    </div>
+  </section>
+
+  <section class="end" aria-labelledby="end-h">
+    <div class="wrap">
+      <h2 id="end-h">Hungry already? Call the counter.</h2>
+      <a class="big" href="tel:+918688670527">+91 86886 70527</a>
+      <div class="btns"><a class="btn w" href="#menu">Fill your bag</a><a class="btn o" href="https://wa.me/918688670527" target="_blank" rel="noopener">WhatsApp us</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>Crumb &amp; Crust, Marredpally, Secunderabad</span><span>Photos: <a href="https://www.rawpixel.com/" rel="noopener">rawpixel</a>, public domain (CC0)</span></div></footer>
+
+<div class="bag" aria-label="Your bag">
   <div class="sheet" id="sheet" hidden>
-    <h2 tabindex="-1">Your order</h2>
+    <h2 tabindex="-1">Your bag</h2>
     <ul id="lines"></ul>
-    <p class="empty" id="empty">Nothing yet. Tap plus on the board.</p>
+    <p class="empty" id="empty">Nothing yet. Tap plus on anything you like.</p>
     <form id="order" novalidate>
       <label for="on">Your name</label><input id="on" name="name" autocomplete="name" required>
       <label for="ot">Pickup day and time</label><input id="ot" name="time" placeholder="Tomorrow, 8 am" required>
       <label for="onote">Note (optional)</label><textarea id="onote" name="note" placeholder="Write 'Happy birthday Asha' on the cake"></textarea>
       <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-      <button class="send" type="submit">Send order on WhatsApp</button>
+      <button class="btn r" type="submit">Send order on WhatsApp</button>
       <p class="msg" id="omsg" role="status"></p>
-      <p class="fine">We confirm the total when we reply. Placeholder: add prices if you want them on the board.</p>
+      <p class="fine">We reply with the total and the pickup time.</p>
     </form>
   </div>
-  <button class="bbar" id="bbar" type="button" aria-expanded="false" aria-controls="sheet"><span id="blabel">Your order is empty</span><span class="count" id="bcount">0</span></button>
+  <button class="bbar" id="bbar" type="button" aria-expanded="false" aria-controls="sheet">
+    <svg viewBox="0 0 38 42" aria-hidden="true"><path d="M4 12h30l-2 28H6z" fill="#C9AB7C"/><path d="M4 12h30l-3 6H7z" fill="#B8945F"/><path d="M12 12V9a7 7 0 0 1 14 0v3" fill="none" stroke="#3A2317" stroke-width="2.6"/></svg>
+    <span id="blabel">Your bag is empty</span><span class="count" id="bcount">0</span>
+  </button>
 </div>
 <script>
 (() => {
@@ -185,61 +308,66 @@ details.q p{margin:0 0 14px;font-size:21px}
   const cart = new Map();
   const bbar = document.getElementById('bbar'), sheet = document.getElementById('sheet');
   const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const dust = (x, y) => {
-    if (rm) return;
-    for (let k = 0; k < 7; k++) {
-      const d = document.createElement('span'); d.className = 'dust'; d.style.left = x + 'px'; d.style.top = y + 'px'; document.body.appendChild(d);
-      const a = Math.random() * Math.PI * 2, r = 20 + Math.random() * 26;
-      d.animate([{ transform: 'translate(0,0)', opacity: .9 }, { transform: `translate(${Math.cos(a) * r}px,${Math.sin(a) * r}px)`, opacity: 0 }], { duration: 520, easing: 'ease-out' }).onfinish = () => d.remove();
-    }
+  const bump = () => { bbar.classList.remove('bump'); void bbar.offsetWidth; bbar.classList.add('bump'); };
+  // The item's photo drops into the bag, so you see where it went.
+  const fly = img => {
+    if (rm || !img) return bump();
+    const a = img.getBoundingClientRect(), b = bbar.querySelector('svg').getBoundingClientRect();
+    const c = img.cloneNode(); c.removeAttribute('srcset'); c.className = 'fly';
+    const s = 64; Object.assign(c.style, { left: a.left + a.width / 2 - s / 2 + 'px', top: a.top + a.height / 2 - s / 2 + 'px', width: s + 'px', height: s + 'px' });
+    document.body.appendChild(c);
+    const dx = b.left + b.width / 2 - (a.left + a.width / 2), dy = b.top + b.height / 2 - (a.top + a.height / 2);
+    c.animate([{ transform: 'translate(0,0) scale(1)', opacity: 1 }, { transform: `translate(${dx * .5}px,${dy * .5 - 80}px) scale(.8)`, opacity: 1, offset: .5 }, { transform: `translate(${dx}px,${dy}px) scale(.3)`, opacity: .6 }], { duration: 620, easing: 'cubic-bezier(.4,0,.6,1)' }).onfinish = () => { c.remove(); bump(); };
   };
   const render = () => {
     let n = 0; const ul = document.getElementById('lines'); ul.innerHTML = '';
     cart.forEach((q, name) => { n += q; const li = document.createElement('li'); const a = document.createElement('span'); a.textContent = name; const b = document.createElement('b'); b.textContent = '× ' + q; li.append(a, b); ul.appendChild(li); });
     document.getElementById('empty').hidden = n > 0;
     document.getElementById('bcount').textContent = n;
-    document.getElementById('blabel').textContent = n ? (sheet.hidden ? 'View your order' : 'Hide your order') : 'Your order is empty';
-    items.forEach(it => { const q = cart.get(it.dataset.name) || 0; it.querySelector('output').textContent = q; it.classList.toggle('has', q > 0); it.querySelector('[data-d="-1"]').disabled = q === 0; });
+    document.getElementById('blabel').textContent = n ? (sheet.hidden ? 'View your bag' : 'Hide your bag') : 'Your bag is empty';
+    items.forEach(it => { const q = cart.get(it.dataset.name) || 0; it.querySelector('output').textContent = q ? q + ' in bag' : 'Add'; it.classList.toggle('has', q > 0); it.querySelector('[data-d="-1"]').disabled = q === 0; });
   };
-  items.forEach(it => it.querySelectorAll('button').forEach(b => b.addEventListener('click', e => {
+  items.forEach(it => it.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
     const name = it.dataset.name, q = Math.max(0, Math.min(20, (cart.get(name) || 0) + +b.dataset.d));
     if (q) cart.set(name, q); else cart.delete(name);
-    if (+b.dataset.d > 0) { const r = b.getBoundingClientRect(); dust(r.left + r.width / 2, r.top + r.height / 2); bbar.classList.remove('bump'); void bbar.offsetWidth; bbar.classList.add('bump'); }
+    if (+b.dataset.d > 0) fly(it.querySelector('img'));
     render();
   })));
   bbar.addEventListener('click', () => { sheet.hidden = !sheet.hidden; bbar.setAttribute('aria-expanded', String(!sheet.hidden)); render(); if (!sheet.hidden) sheet.querySelector('h2').focus(); });
+  // Tabs follow the shelf you are looking at.
+  const tabs = [...document.querySelectorAll('.tabs a')];
+  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) tabs.forEach(t => t.setAttribute('aria-current', String(t.hash === '#' + e.target.id))); }), { rootMargin: '-40% 0px -55% 0px' }).observe(document.getElementById('bread'));
+  ['pastry', 'cake'].forEach(id => tabs.length && new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) tabs.forEach(t => t.setAttribute('aria-current', String(t.hash === '#' + id))); }), { rootMargin: '-40% 0px -55% 0px' }).observe(document.getElementById(id)));
   const f = document.getElementById('order'), msg = document.getElementById('omsg');
   f.addEventListener('submit', e => {
     e.preventDefault();
     if (f.elements.website.value) return;
-    if (!cart.size) { msg.textContent = 'Add something from the board first.'; return; }
+    if (!cart.size) { msg.textContent = 'Add something to your bag first.'; return; }
     if (!f.elements.name.value.trim()) { msg.textContent = 'Add your name.'; f.elements.name.focus(); return; }
     if (!f.elements.time.value.trim()) { msg.textContent = 'Add a pickup day and time.'; f.elements.time.focus(); return; }
     const list = [...cart].map(([k, q]) => `${q} × ${k}`).join('\n');
-    const text = `Hello Crumb and Crust, I would like to order:\n${list}\nName: ${f.elements.name.value.trim()}\nPickup: ${f.elements.time.value.trim()}` + (f.elements.note.value.trim() ? `\nNote: ${f.elements.note.value.trim()}` : '');
+    const text = `Hello Crumb & Crust, I would like to order:\n${list}\nName: ${f.elements.name.value.trim()}\nPickup: ${f.elements.time.value.trim()}` + (f.elements.note.value.trim() ? `\nNote: ${f.elements.note.value.trim()}` : '');
     try { const all = JSON.parse(localStorage.getItem('crumb-orders') || '[]'); all.push({ at: new Date().toISOString(), text }); localStorage.setItem('crumb-orders', JSON.stringify(all)); } catch (_) {}
-    window.open('https://wa.me/910000000000?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    window.open('https://wa.me/918688670527?text=' + encodeURIComponent(text), '_blank', 'noopener');
     msg.textContent = 'WhatsApp opened with your list. Press send there to finish.';
   });
   // Cake photos added by the bakery in admin.html.
   const pins = document.getElementById('pins');
   const pinBtns = [];
-  const syncPins = () => pinBtns.forEach(([b, key]) => { const on = cart.has(key); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Added to your order' : 'Order one like this'; });
+  const syncPins = () => pinBtns.forEach(([b, key]) => { const on = cart.has(key); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'In your bag' : 'Order one like this'; });
   fetch('cakes.json?v=' + Date.now()).then(r => r.ok ? r.json() : []).then(list => {
     if (!Array.isArray(list) || !list.length) return;
     list.forEach(c => {
       const li = document.createElement('li'); li.className = 'pin';
-      const img = new Image(); img.src = c.photo; img.alt = c.name; img.loading = 'lazy'; img.decoding = 'async';
+      const fr = document.createElement('div'); fr.className = 'arch';
+      const img = new Image(); img.src = c.photo; img.alt = c.name; img.loading = 'lazy'; img.decoding = 'async'; fr.appendChild(img);
       const h = document.createElement('h3'); h.textContent = c.name;
       const pdesc = document.createElement('p'); pdesc.textContent = c.desc || '';
       const b = document.createElement('button'); b.type = 'button';
       const key = 'Cake like the photo: ' + c.name;
-      b.addEventListener('click', () => {
-        if (cart.has(key)) cart.delete(key); else { cart.set(key, 1); const r = b.getBoundingClientRect(); dust(r.left + r.width / 2, r.top + r.height / 2); bbar.classList.remove('bump'); void bbar.offsetWidth; bbar.classList.add('bump'); }
-        render(); syncPins();
-      });
+      b.addEventListener('click', () => { if (cart.has(key)) cart.delete(key); else { cart.set(key, 1); fly(img); } render(); syncPins(); });
       pinBtns.push([b, key]);
-      li.append(img, h, pdesc, b); pins.appendChild(li);
+      li.append(fr, h, pdesc, b); pins.appendChild(li);
     });
     document.getElementById('gallery').hidden = false; syncPins();
   }).catch(() => {});
@@ -247,15 +375,15 @@ details.q p{margin:0 0 14px;font-size:21px}
 })();
 </script>
 <script>
-// Photos added by the business in photos.html. Nothing shows until they add some.
+// Photos added by the business in photos.html replace the stock photos.
 (() => {
   const mk = (src, alt, cls) => { const i = new Image(); i.src = src; i.alt = alt || ''; if (cls) i.className = cls; i.loading = 'lazy'; i.decoding = 'async'; return i; };
   fetch('media.json?v=' + Date.now()).then(r => r.ok ? r.json() : null).then(m => { if (!m) return; const store = Array.isArray(m.store) ? m.store : [], prod = m.products || {};
-const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-    document.querySelectorAll('.item[data-name]').forEach(it => { const p = prod[slug(it.dataset.name)], svg = it.querySelector('svg'); if (!p || !svg) return; it.classList.add('pic'); svg.replaceWith(mk(p.photo, '', 'thumb')); });
+    const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    document.querySelectorAll('.item[data-name]').forEach(it => { const p = prod[slug(it.dataset.name)], img = it.querySelector('img'); if (!p || !img) return; img.removeAttribute('srcset'); img.src = p.photo; });
     if (!store.length) return;
     const ul = document.getElementById('wall-list');
-    store.forEach(s => { const li = document.createElement('li'); li.appendChild(mk(s.photo, s.caption || 'Inside Crumb and Crust')); if (s.caption) { const p = document.createElement('p'); p.textContent = s.caption; li.appendChild(p); } ul.appendChild(li); });
+    store.forEach(s => { const li = document.createElement('li'); li.appendChild(mk(s.photo, s.caption || 'Inside Crumb & Crust')); if (s.caption) { const p = document.createElement('p'); p.textContent = s.caption; li.appendChild(p); } ul.appendChild(li); });
     document.getElementById('wall').hidden = false;
   }).catch(() => {});
 })();
