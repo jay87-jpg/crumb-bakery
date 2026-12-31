@@ -1,0 +1,19 @@
+{
+  "_how": "Fill in what you have. Anything left empty stays hidden on the site. Reviews must be real ones, copied word for word. Names in soldOut and eggless must match the menu exactly, for example \"Butter croissant\".",
+  "hours": "",
+  "googleMaps": "",
+  "swiggy": "",
+  "zomato": "",
+  "instagram": "",
+  "gstin": "",
+  "soldOut": [],
+  "eggless": [],
+  "googleReviews": "",
+  "reviews": [
+    {
+      "text": "",
+      "name": "",
+      "source": "Google"
+    }
+  ]
+}
